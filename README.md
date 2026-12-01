@@ -47,6 +47,3 @@
   <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=kimutaikoech-qml&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
 </p>
 
-<p align ="centre">
-   <img src="./assets/CODE.gif" width="350"/>
-</p>
