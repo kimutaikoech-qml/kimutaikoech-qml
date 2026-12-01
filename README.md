@@ -8,7 +8,7 @@
 <h2>🌐 Connect With Me</h2>
 
 <p>
-  <a href="https:// https://www.instagram.com/k.__.slade/">
+  <a href="https://www.instagram.com/k.__.slade/">
     <img src="https://skillicons.dev/icons?i=instagram" width="40" />
   </a>
   <a href="https://www.linkedin.com/in/kelvinkimutai-ml/">
